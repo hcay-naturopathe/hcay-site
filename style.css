@@ -1,0 +1,54 @@
+:root{color-scheme:light;--ivoire:#F6F1E7;--sable:#EDE3D3;--terre:#B5653F;--terre-f:#97502F;--foret:#1F2D24;--olive:#5E6B4E;--brun:#5A4031;--ink:#2B231D;--doux:#6E6157;--line:#DCCFBC;--r:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--ivoire);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--foret);line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(38px,6vw,62px)}h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:clamp(22px,2.6vw,27px)}
+p{margin:0 0 1em}a{color:var(--terre-f)}img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.narrow{width:min(760px,100% - 40px);margin-inline:auto}
+.script{font-family:Caveat,cursive;color:var(--terre);font-size:1.5em;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.5em;border-radius:999px;background:var(--terre);color:#fff;text-decoration:none;font-weight:500;border:2px solid var(--terre);transition:background .2s}
+.btn:hover{background:var(--terre-f);border-color:var(--terre-f)}
+.btn.ghost{background:transparent;color:var(--foret);border-color:var(--foret)}.btn.ghost:hover{background:var(--foret);color:var(--ivoire)}
+.btn.light{background:var(--ivoire);color:var(--foret);border-color:var(--ivoire)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:clamp(56px,8vw,100px) 0}
+.band-sable{background:var(--sable)}.band-foret{background:var(--foret);color:#E9E2D3}.band-foret h2,.band-foret h3{color:var(--ivoire)}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--doux)}
+.note{font-size:14px;color:var(--doux)}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:#FBF8F2;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+:focus-visible{outline:3px solid var(--terre);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* en-tête */
+.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.brand img{width:96px}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{color:var(--ink);text-decoration:none;font-size:15.5px}
+.nav a[aria-current]{color:var(--terre-f);font-weight:500}
+.nav .btn{color:#fff;min-height:44px;padding:.5em 1.2em}
+.burger{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;color:var(--foret)}
+@media(max-width:920px){.burger{display:block}.nav{position:absolute;top:74px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ivoire);border-bottom:1px solid var(--line);padding:8px 20px 20px;display:none}.nav.open{display:flex}.nav a{padding:13px 0;border-bottom:1px solid var(--line)}.nav .btn{margin-top:14px;border:0}}
+
+/* bandeau offre */
+.launch-bar{background:var(--terre);color:#fff;text-align:center;font-size:15px;padding:9px 16px}
+.launch-bar a{color:#fff;font-weight:500}
+
+/* pied de page */
+footer{background:var(--foret);color:#CFC6B5;padding:64px 0 28px;font-size:15px}
+footer .cols{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+footer img{width:130px;margin-bottom:14px}
+footer h4{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--ivoire);margin:0 0 10px;font-weight:600}
+footer a{color:#E9E2D3;text-decoration:none}footer a:hover{text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer .legal{border-top:1px solid #3A4A3F;margin-top:40px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13.5px}
+
+/* tableaux de tarifs */
+.prices{width:100%;border-collapse:collapse}
+.prices td{padding:13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.prices td:last-child{text-align:right;white-space:nowrap;font-weight:500;color:var(--foret);padding-left:14px}
+.prices small{display:block;color:var(--doux);font-size:14px}
+.old{text-decoration:line-through;color:var(--doux);font-weight:400;margin-right:6px}
